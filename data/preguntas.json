@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "bloque": "intereses",
+    "dimension": "R",
+    "peso": 1,
+    "texto": "Me gusta armar, reparar o probar cómo funcionan cosas físicas, equipos o herramientas."
+  },
+  {
+    "id": 2,
+    "bloque": "intereses",
+    "dimension": "I",
+    "peso": 1,
+    "texto": "Disfruto investigar a fondo cómo ocurre un fenómeno o resolver acertijos lógicos."
+  },
+  {
+    "id": 3,
+    "bloque": "intereses",
+    "dimension": "A",
+    "peso": 1,
+    "texto": "Me atrae crear piezas visuales, escribir, diseñar o expresar ideas de forma original."
+  },
+  {
+    "id": 4,
+    "bloque": "intereses",
+    "dimension": "S",
+    "peso": 1,
+    "texto": "Me motiva explicar temas a otros, escuchar y apoyar a personas cuando tienen problemas."
+  },
+  {
+    "id": 5,
+    "bloque": "intereses",
+    "dimension": "E",
+    "peso": 1,
+    "texto": "Me gusta proponer ideas, convencer a otros y tomar la iniciativa en proyectos o ventas."
+  },
+  {
+    "id": 6,
+    "bloque": "intereses",
+    "dimension": "C",
+    "peso": 1,
+    "texto": "Me siento cómodo organizando datos, presupuestos, horarios o siguiendo normas claras."
+  }
+]

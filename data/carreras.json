@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "ingenieria-en-sistemas",
+    "nombre": "Ingeniería en Sistemas / Informática",
+    "modalidad": "Ingeniería / TSU",
+    "pesos": {
+      "R": 0.25,
+      "I": 0.45,
+      "A": 0.05,
+      "S": 0.05,
+      "E": 0.05,
+      "C": 0.15
+    },
+    "panorama_real": "Diseñar, construir, probar y mantener software, bases de datos, redes o sistemas que resuelven problemas operativos o de información.",
+    "mitos_realidad": "Mito: 'Es solo armar PC o saber usar Office'. Realidad: gran parte del trabajo es lógica, programación, análisis de procesos y resolución continua de errores.",
+    "materias_clave": ["Matemática y lógica", "Algoritmos y programación", "Bases de datos y redes"],
+    "universidades_referencia_ve": ["UCV", "USB", "LUZ", "ULA", "UNEFA", "URBE", "IUT / politécnicos"]
+  },
+  {
+    "slug": "administracion-y-finanzas",
+    "nombre": "Administración / Ciencias Administrativas",
+    "modalidad": "Licenciatura / TSU",
+    "pesos": {
+      "R": 0.05,
+      "I": 0.10,
+      "A": 0.05,
+      "S": 0.15,
+      "E": 0.35,
+      "C": 0.30
+    },
+    "panorama_real": "Planificar recursos, gestionar presupuestos, analizar costos, coordinar equipos y tomar decisiones operativas o comerciales en organizaciones.",
+    "mitos_realidad": "Mito: 'Es solo sumar y restar o no ver números complejos'. Realidad: involucra contabilidad, estadística, análisis financiero, gestión de personas y estrategia.",
+    "materias_clave": ["Contabilidad y finanzas", "Matemática financiera / estadística", "Gestión y economía"],
+    "universidades_referencia_ve": ["UCV", "UC", "LUZ", "ULA", "UNIMET", "UCAB", "IUT / colegios universitarios"]
+  }
+]
